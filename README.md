@@ -1,0 +1,1 @@
+Minimal frontend (Vite + React). Start with `npm install` then `npm run dev`.
